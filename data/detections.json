@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "ClickFix / paste-and-run via the Run dialog",
+    "source": "Red Canary",
+    "source_url": "https://redcanary.com/threat-detection-report/techniques/malicious-copy-and-paste/",
+    "area": "Windows endpoint, initial access",
+    "attack": "Fake-CAPTCHA lure → Win+R paste → explorer.exe spawns PowerShell/cmd/mshta; command recorded in RunMRU",
+    "rules": "7 Wazuh rules (100520–100526), 2 Sigma rules",
+    "result": "Pass",
+    "detail": "Caught on two independent artifacts — the explorer-spawned interpreter and the RunMRU paste — plus a correlation rule; no-Sysmon fallbacks via 4688/4104",
+    "writeup": "clickfix-paste-run",
+    "code": "https://github.com/Mohammedalkahala/purpleloop/tree/main/detections/clickfix-paste-run"
+  },
+  {
     "date": "2026-11-13",
     "title": "Rogue ScreenConnect spawning a script host",
     "source": "Huntress",
