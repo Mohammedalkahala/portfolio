@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Cleartext HTTP credentials to an internal server",
+    "source": "Network-hygiene hunt (ATHF / LOCK)",
+    "source_url": "https://nebulock.io/blog/agentic-threat-hunting-framework",
+    "area": "Network, credential hygiene",
+    "attack": "A sync client sending HTTP Basic credentials in cleartext to an internal file server (~280/day for five weeks)",
+    "rules": "2 Wazuh rules (100530 event, 100531 correlation)",
+    "result": "Pass",
+    "detail": "Found by a hunt, not an alert; the detection fired ~12/hr on live traffic, then dropped to 0 after the server was moved behind TLS - the fix verified by the detection going silent",
+    "writeup": "network-hygiene-hunt",
+    "code": "https://github.com/Mohammedalkahala/purpleloop/tree/main/detections/cleartext-http-creds"
+  },
+  {
     "date": "2026-12-01",
     "title": "Azure RBAC role assignment created",
     "source": "MITRE ATT&CK T1098",
